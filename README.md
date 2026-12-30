@@ -1,12 +1,12 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/banner-port-dark.svg"><img src="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/banner-port-light.svg" width="100%" alt="Sardorbek (Bek), Busan"></picture></p>
-<p align="center"><strong>AI &amp; Full-Stack Engineer</strong> &nbsp;·&nbsp; Busan, South Korea 🇰🇷</p>
+<p align="center"><strong>⭐ AI &amp; Full-Stack Engineer</strong> &nbsp;·&nbsp; 📍 Busan, South Korea 🇰🇷</p>
 <p align="center">
 <a href="mailto:sardor.seniorr@gmail.com"><img src="https://img.shields.io/badge/Email-sardor.seniorr%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://www.linkedin.com/in/sardorbek-madgoziev/"><img src="https://img.shields.io/badge/LinkedIn-sardorbek--madgoziev-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://t.me/srd_stack"><img src="https://img.shields.io/badge/Telegram-srd__stack-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a></p>
 <blockquote><p>안녕하세요 풀스택 개발자 사르도르벡 (베키)라고 합니다.<br>호서대학교 대학원에서 컴퓨터공학을 전공했고 Node.js · NestJS · Next.js로 기획부터 DB 설계 · API · 프론트엔드 · 배포까지 혼자 완성한 서비스를 만들어 왔습니다.<br>한국어 TOPIK 4급이며 풀스택 / 소프트웨어 엔지니어 포지션을 찾고 있습니다.</p></blockquote>
 
-## Projects
+## 🚀 Projects
 
 <p>Five solo builds, all deployed. Click a picture to open the live demo.</p>
 <table>
@@ -19,7 +19,7 @@
 </table>
 <p><strong>In progress:</strong> <a href="https://github.com/bek-engineer/Nestar">Nestar</a>, a real-estate platform backend (NestJS monorepo, MongoDB).</p>
 
-## Tech stack
+## 🛠️ Tech stack
 
 <table>
 <tr><td><strong>Languages</strong></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/stack-ts-dark.svg"><img src="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/stack-ts-light.svg" alt="TypeScript, JavaScript, Python"></picture></td></tr>
@@ -30,6 +30,6 @@
 <tr><td><strong>Testing &amp; DevOps</strong></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/stack-docker-dark.svg"><img src="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/stack-docker-light.svg" alt="Docker, GitHub Actions, AWS, Vercel, Jest, Vitest, Git"></picture> &nbsp;<code>Playwright</code></td></tr>
 </table>
 
-## About
+## 👨‍💻 Executive Summary
 
 <ul><li>I build products <strong>end to end</strong>: planning, database design, REST and GraphQL APIs, frontend, tests and deployment.</li><li>Strongest on the <strong>backend and database side</strong>: modular NestJS architecture, schema design, transactions, indexes and data integrity.</li><li>M.S. coursework in Computer Engineering, Hoseo University (2026). Currently taking an online Agentic Full-Stack AI Engineering course (until early 2027).</li><li>Uzbek (native) · Korean (fluent, TOPIK 4) · Russian (advanced) · English (intermediate)</li></ul>
