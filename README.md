@@ -3,8 +3,8 @@
 # Sardorbek (Bek)
 
 <p align="center">
-    📍 <strong>Busan, South Korea 🇰🇷</strong> &nbsp;|&nbsp; 
     🤖 <strong>AI & Full-Stack Engineer</strong> &nbsp;|&nbsp;
+    📍 <strong>Busan, South Korea 🇰🇷</strong>
 </p>
 
 [![Email](https://img.shields.io/badge/Email-sardor.seniorr%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sardor.seniorr@gmail.com)
