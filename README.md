@@ -2,9 +2,10 @@
 
 # Sardorbek (Bek)
 
-**Full-Stack Developer** · Node.js · NestJS · Next.js · React · TypeScript
-
-📍 Gyeongsan, South Korea &nbsp;·&nbsp; Open to Full-Stack / Software Engineer roles
+<p align="center">
+    📍 <strong>Busan, South Korea 🇰🇷</strong> &nbsp;|&nbsp; 
+    🤖 <strong>AI & Full-Stack Engineer</strong> &nbsp;|&nbsp;
+</p>
 
 [![Email](https://img.shields.io/badge/Email-sardor.seniorr%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sardor.seniorr@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sardorbek--madgoziev-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sardorbek-madgoziev/)
