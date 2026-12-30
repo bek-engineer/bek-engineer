@@ -4,7 +4,7 @@
 <a href="mailto:sardor.seniorr@gmail.com"><img src="https://img.shields.io/badge/Email-sardor.seniorr%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://www.linkedin.com/in/sardorbek-madgoziev/"><img src="https://img.shields.io/badge/LinkedIn-sardorbek--madgoziev-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://t.me/srd_stack"><img src="https://img.shields.io/badge/Telegram-srd__stack-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a></p>
-<blockquote><p>안녕하세요 풀스택 개발자 사르도르벡 (베키)라고 합니다.<br>호서대학교 대학원에서 컴퓨터공학을 전공했고 Node.js · NestJS · Next.js로 기획부터 DB 설계 · API · 프론트엔드 · 배포까지 혼자 완성한 서비스를 만들어 왔습니다.<br>한국어 TOPIK 4급이며 풀스택 / 소프트웨어 엔지니어 포지션을 찾고 있습니다.</p></blockquote>
+<blockquote><p>안녕하세요 풀스택 개발자 사르도르벡 (베키)라고 합니다.<br>호서대학교 대학원에서 컴퓨터공학을 전공했고 Node.js · NestJS · Next.js로 기획부터 DB 설계 · API · 프론트엔드 · 배포까지 혼자 완성한 서비스를 만들어 왔습니다.<br>한국어 TOPIK 4급 수준이며, 일상적인 의사소통이 가능합니다. 입사 초기 업무상 의사소통에 어려움이 있더라도, 제가 직접 준비한 문서와 자료를 활용하여 원활하게 소통할 수 있도록 노력하겠습니다.</p></blockquote>
 
 ## 🚀 Projects
 
