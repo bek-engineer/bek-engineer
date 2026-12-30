@@ -1,5 +1,5 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/banner-port-dark.svg"><img src="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/banner-port-light.svg" width="100%" alt="Sardorbek (Bek), Busan"></picture></p>
-<p align="center"><strong>⭐ AI &amp; Full-Stack Engineer</strong> &nbsp;·&nbsp; 📍 Busan, South Korea 🇰🇷</p>
+<p align="center"><strong>⭐ AI &amp; Full-Stack Engineer</strong> &nbsp; &nbsp; 📍 Busan, South Korea 🇰🇷</p>
 <p align="center">
 <a href="mailto:sardor.seniorr@gmail.com"><img src="https://img.shields.io/badge/Email-sardor.seniorr%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://www.linkedin.com/in/sardorbek-madgoziev/"><img src="https://img.shields.io/badge/LinkedIn-sardorbek--madgoziev-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
