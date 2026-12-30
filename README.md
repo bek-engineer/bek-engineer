@@ -1,71 +1,35 @@
-<div align="center">
-
-# Sardorbek (Bek)
-
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/banner-port-dark.svg"><img src="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/banner-port-light.svg" width="100%" alt="Sardorbek (Bek), Busan"></picture></p>
+<p align="center"><strong>AI &amp; Full-Stack Engineer</strong> &nbsp;·&nbsp; Busan, South Korea 🇰🇷</p>
 <p align="center">
-    🤖 <strong>AI & Full-Stack Engineer</strong> &nbsp;|&nbsp;
-    📍 <strong>Busan, South Korea 🇰🇷</strong>
-</p>
+<a href="mailto:sardor.seniorr@gmail.com"><img src="https://img.shields.io/badge/Email-sardor.seniorr%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://www.linkedin.com/in/sardorbek-madgoziev/"><img src="https://img.shields.io/badge/LinkedIn-sardorbek--madgoziev-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://t.me/srd_stack"><img src="https://img.shields.io/badge/Telegram-srd__stack-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a></p>
+<blockquote><p>안녕하세요 풀스택 개발자 사르도르벡 (베키)라고 합니다.<br>호서대학교 대학원에서 컴퓨터공학을 전공했고 Node.js · NestJS · Next.js로 기획부터 DB 설계 · API · 프론트엔드 · 배포까지 혼자 완성한 서비스를 만들어 왔습니다.<br>한국어 TOPIK 4급이며 풀스택 / 소프트웨어 엔지니어 포지션을 찾고 있습니다.</p></blockquote>
 
-[![Email](https://img.shields.io/badge/Email-sardor.seniorr%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sardor.seniorr@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sardorbek--madgoziev-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sardorbek-madgoziev/)
-[![Telegram](https://img.shields.io/badge/Telegram-srd__stack-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/srd_stack)
+## Projects
 
-</div>
+<p>Five solo builds, all deployed. Click a picture to open the live demo.</p>
+<table>
+<tr><td colspan="2"><a href="https://hannaru.duckdns.org"><img src="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/hannaru-demo.webp" width="100%" alt="Hannaru: robots moving containers in a simulated port yard"></a><br><br>
+<strong><a href="https://github.com/bek-engineer/Hannaru">Hannaru</a></strong> · Port robot control platform (simulated fleet)<br>Live map, missions sent as VDA 5050 orders over MQTT, alarms when a robot stops responding, mission history and command audit log, role and site permissions.<br><sub>NestJS · GraphQL · PostgreSQL · TypeORM · MQTT · Socket.IO · Next.js · Python · Docker</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://milcow-b2b.vercel.app"><img src="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/milcow.jpg" width="100%" alt="Milcow B2B home page"></a><br><br><strong><a href="https://github.com/bek-engineer/Milcow-B2B">Milcow B2B</a></strong> · Dairy trading platform<br>Bulk orders by the ton, monthly supply contracts, warehouse pickup slots, Toss Payments, RAG chatbot and AI contract drafting.<br><sub>Next.js · NestJS · PostgreSQL · Prisma · pgvector · Socket.IO · Docker</sub></td>
+<td width="50%" valign="top"><a href="https://starbelly-web.vercel.app"><img src="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/starbelly.jpg" width="100%" alt="Starbelly home page"></a><br><br><strong><a href="https://github.com/bek-engineer/Starbelly-admin">Starbelly</a></strong> · Restaurant platform<br>Toss payment with server-side amount check, real-time kitchen screen, reservations protected against double booking, sales analytics.<br><sub>Express · TypeScript · MongoDB · Socket.IO · React · Jest</sub><br><sub><a href="https://starbelly-api.onrender.com/admin">Admin</a> · <a href="https://github.com/bek-engineer/Starbelly-react-vite">Frontend repo</a></sub></td></tr>
+<tr><td valign="top"><a href="https://kre-ai-market.vercel.app"><img src="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/kre.jpg" width="100%" alt="KRE AI Market search page"></a><br><br><strong><a href="https://github.com/bek-engineer/Kre-AI-market">KRE AI Market</a></strong> · Rice marketplace with AI search<br>Natural-language search turned into a structured filter, price charts with an LLM-written report, human + AI support chat in 4 languages.<br><sub>React · MUI · Express · TypeScript · MongoDB · Gemini API</sub></td>
+<td valign="top"><a href="https://wonback-web.vercel.app"><img src="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/wonback.jpg" width="100%" alt="WonBack monthly hours page with sample data"></a><br><br><strong><a href="https://github.com/bek-engineer/WonBack">WonBack</a></strong> · Work-hour records and pay calculation<br>Workers and employers check the same records and rules: step-by-step calculation, Korean PDF documents, specialist consultation, 3 languages.<br><sub>Next.js · NestJS · GraphQL · MongoDB · Vitest · Playwright</sub></td></tr>
+</table>
+<p><strong>In progress:</strong> <a href="https://github.com/bek-engineer/Nestar">Nestar</a>, a real-estate platform backend (NestJS monorepo, MongoDB).</p>
 
-> 안녕하세요 풀스택 개발자 사르도르벡 (베키)라고 합니다.<br/>
-> 호서대학교 대학원에서 컴퓨터공학을 전공했고 Node.js · NestJS · Next.js로 기획부터 DB 설계 · API · 프론트엔드 · 배포까지 혼자 완성한 서비스를 만들어 왔습니다.<br/>
-> 한국어 TOPIK 4급이며 풀스택 / 소프트웨어 엔지니어 포지션을 찾고 있습니다.
+## Tech stack
 
----
+<table>
+<tr><td><strong>Languages</strong></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/stack-ts-dark.svg"><img src="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/stack-ts-light.svg" alt="TypeScript, JavaScript, Python"></picture></td></tr>
+<tr><td><strong>Backend</strong></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/stack-nodejs-dark.svg"><img src="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/stack-nodejs-light.svg" alt="Node.js, NestJS, Express, GraphQL"></picture> &nbsp;<code>Socket.IO</code> <code>MQTT</code></td></tr>
+<tr><td><strong>Database</strong></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/stack-postgres-dark.svg"><img src="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/stack-postgres-light.svg" alt="PostgreSQL, MongoDB, Prisma"></picture> &nbsp;<code>Mongoose</code> <code>TypeORM</code> <code>pgvector</code></td></tr>
+<tr><td><strong>Frontend</strong></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/stack-react-dark.svg"><img src="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/stack-react-light.svg" alt="React, Next.js, Vite, Tailwind CSS, MUI"></picture></td></tr>
+<tr><td><strong>LLM features</strong></td><td><code>Gemini API</code> <code>RAG chatbot</code> <code>Natural-language search</code> <code>Contract drafting</code></td></tr>
+<tr><td><strong>Testing &amp; DevOps</strong></td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/stack-docker-dark.svg"><img src="https://raw.githubusercontent.com/bek-engineer/bek-engineer/main/assets/stack-docker-light.svg" alt="Docker, GitHub Actions, AWS, Vercel, Jest, Vitest, Git"></picture> &nbsp;<code>Playwright</code></td></tr>
+</table>
 
 ## About
 
-- Full-stack developer who builds products **end to end** — planning, database design, REST APIs, GraphQL APIs, frontend, tests and deployment.
-- Strongest on the **backend and database side**: MVC and modular NestJS architecture, MongoDB and PostgreSQL schema design, transactions, indexes and data integrity.
-- Every project below is a **solo build that is deployed and running**, with real-world flows such as payments (Toss Payments test mode), real-time updates (Socket.IO) and LLM API integration (Google Gemini).
-- M.S. coursework in Computer Engineering, Hoseo University (2026) · Currently taking an online Agentic Full-Stack AI Engineering course (until early 2027).
-
-## Featured Projects
-
-| Project | What it is | Stack | Links |
-|---|---|---|---|
-| **[Milcow B2B](https://github.com/bek-engineer/Milcow-B2B)** | B2B dairy trading platform — bulk orders by the ton, supply contracts that generate monthly orders, warehouse pickup slots with real-time status, Kakao Map, Toss Payments, RAG chatbot and AI contract drafting | Next.js · NestJS · PostgreSQL · Prisma · pgvector · Socket.IO · Turborepo · Docker | [Live](https://milcow-b2b.vercel.app) |
-| **[Starbelly](https://github.com/bek-engineer/Starbelly-admin)** | Restaurant platform — ordering, Toss payment with server-side amount check and idempotency, real-time kitchen screen, table reservations protected against double booking, point ledger, sales analytics | Node.js · Express · TypeScript · MongoDB · Socket.IO · React (Vite) · Jest · Docker | [Live](https://starbelly-web.vercel.app) · [Admin](https://starbelly-api.onrender.com/admin) · [Frontend repo](https://github.com/bek-engineer/Starbelly-react-vite) |
-| **[KRE AI Market](https://github.com/bek-engineer/Kre-AI-market)** | Rice marketplace with LLM natural-language search (sentence → structured filter → MongoDB), price charts with an LLM-written market report, and a human + AI support chat in 4 languages | React · MUI · Express · TypeScript · MongoDB · Gemini API | [Live](https://kre-ai-market.vercel.app) |
-| **[Hannaru](https://github.com/bek-engineer/Hannaru)** | Control platform for port and logistics robots (simulated fleet and yard) — live map, missions sent as VDA 5050 orders over MQTT, alarms when a robot stops responding, mission history and command audit log, role and site permissions | NestJS · GraphQL · PostgreSQL · TypeORM · MQTT · Socket.IO · Next.js · Python · Docker | [Live](https://hannaru.duckdns.org) |
-| **[WonBack](https://github.com/bek-engineer/WonBack)** | Work-hour records and transparent pay calculation for foreign workers in Korea, so workers and employers can check the same records and rules — step-by-step calculation, Korean PDF documents, specialist consultation with consent-based sharing, in 3 languages | Next.js · NestJS · GraphQL · MongoDB · Apollo · Gemini API · Vitest · Playwright | [Live](https://wonback-web.vercel.app) |
-| **[Nestar](https://github.com/bek-engineer/Nestar)** *(in progress)* | Real-estate platform backend — NestJS monorepo (API + batch) | NestJS · TypeScript · MongoDB | — |
-
-## Tech Stack
-
-**Backend** &nbsp;
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
-
-**Database** &nbsp;
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
-
-**Frontend** &nbsp;
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white)
-
-**DevOps & Tools** &nbsp;
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-## Languages
-
-Uzbek (native) · Korean (fluent, TOPIK 4) · English (intermediate) · Russian (advanced)
+<ul><li>I build products <strong>end to end</strong>: planning, database design, REST and GraphQL APIs, frontend, tests and deployment.</li><li>Strongest on the <strong>backend and database side</strong>: modular NestJS architecture, schema design, transactions, indexes and data integrity.</li><li>M.S. coursework in Computer Engineering, Hoseo University (2026). Currently taking an online Agentic Full-Stack AI Engineering course (until early 2027).</li><li>Uzbek (native) · Korean (fluent, TOPIK 4) · Russian (advanced) · English (intermediate)</li></ul>
