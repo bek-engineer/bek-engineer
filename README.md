@@ -1,6 +1,6 @@
 <div align="center">
 
-# Sardorbek (Edward)
+# Sardorbek (Bek)
 
 **Full-Stack Developer** · Node.js · NestJS · Next.js · React · TypeScript
 
@@ -29,10 +29,10 @@
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
-| **[Milcow B2B](https://github.com/Edwardd-stack/Milcow-B2B)** | B2B dairy trading platform — bulk orders by the ton, supply contracts that generate monthly orders, warehouse pickup slots with real-time status, Kakao Map, Toss Payments, RAG chatbot and AI contract drafting | Next.js · NestJS · PostgreSQL · Prisma · pgvector · Socket.IO · Turborepo · Docker | [Live](https://milcow-b2b.vercel.app) |
-| **[Starbelly](https://github.com/Edwardd-stack/Starbelly-admin)** | Restaurant platform — ordering, Toss payment with server-side amount check and idempotency, real-time kitchen screen, table reservations protected against double booking, point ledger, sales analytics | Node.js · Express · TypeScript · MongoDB · Socket.IO · React (Vite) · Jest · Docker | [Live](https://starbelly-web.vercel.app) · [Admin](https://starbelly-api.onrender.com/admin) · [Frontend repo](https://github.com/Edwardd-stack/Starbelly-react-vite) |
-| **[KRE AI Market](https://github.com/Edwardd-stack/Kre-AI-market)** | Rice marketplace with LLM natural-language search (sentence → structured filter → MongoDB), price charts with an LLM-written market report, and a human + AI support chat in 4 languages | React · MUI · Express · TypeScript · MongoDB · Gemini API | [Live](https://kre-ai-market.vercel.app) |
-| **[Nestar](https://github.com/Edwardd-stack/Nestar)** *(in progress)* | Real-estate platform backend — NestJS monorepo (API + batch) | NestJS · TypeScript · MongoDB | — |
+| **[Milcow B2B](https://github.com/bek-engineer/Milcow-B2B)** | B2B dairy trading platform — bulk orders by the ton, supply contracts that generate monthly orders, warehouse pickup slots with real-time status, Kakao Map, Toss Payments, RAG chatbot and AI contract drafting | Next.js · NestJS · PostgreSQL · Prisma · pgvector · Socket.IO · Turborepo · Docker | [Live](https://milcow-b2b.vercel.app) |
+| **[Starbelly](https://github.com/bek-engineer/Starbelly-admin)** | Restaurant platform — ordering, Toss payment with server-side amount check and idempotency, real-time kitchen screen, table reservations protected against double booking, point ledger, sales analytics | Node.js · Express · TypeScript · MongoDB · Socket.IO · React (Vite) · Jest · Docker | [Live](https://starbelly-web.vercel.app) · [Admin](https://starbelly-api.onrender.com/admin) · [Frontend repo](https://github.com/bek-engineer/Starbelly-react-vite) |
+| **[KRE AI Market](https://github.com/bek-engineer/Kre-AI-market)** | Rice marketplace with LLM natural-language search (sentence → structured filter → MongoDB), price charts with an LLM-written market report, and a human + AI support chat in 4 languages | React · MUI · Express · TypeScript · MongoDB · Gemini API | [Live](https://kre-ai-market.vercel.app) |
+| **[Nestar](https://github.com/bek-engineer/Nestar)** *(in progress)* | Real-estate platform backend — NestJS monorepo (API + batch) | NestJS · TypeScript · MongoDB | — |
 
 ## Tech Stack
 
